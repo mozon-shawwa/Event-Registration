@@ -1,4 +1,3 @@
-````md
 # CodeAlpha Event Registration System - Backend
 
 A production-ready REST API for an **Event Registration System** built with **Node.js**, **Express.js**, **PostgreSQL**, and **Prisma ORM**.
@@ -346,4 +345,3 @@ All fixes were verified with an in-memory end-to-end test suite covering registr
 # 👨‍💻 Author
 
 Developed as part of the **CodeAlpha Backend Development Internship**.
-````
